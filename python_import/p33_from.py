@@ -1,0 +1,16 @@
+from p31_sample import test
+
+x = 222
+
+def main_func():
+    print("x :", x)
+main_func()
+
+print("=============================")
+test()
+
+
+############### 복습 비교 ########################
+print("=============================")
+import p31_sample
+p31_sample.test()
